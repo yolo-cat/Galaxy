@@ -1,0 +1,5 @@
+{
+  "name": "3D Stellar Card Gallery",
+  "description": "An immersive 3D image gallery built with React, TypeScript, and React Three Fiber. Users can explore a galaxy of cards, click to view details in a modal, and interact with the 3D scene. This project demonstrates the integration of a complex, single-file component into a modern React application structure.",
+  "requestFramePermissions": []
+}
